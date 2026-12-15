@@ -28,7 +28,7 @@ The app may keep settings, gameplay state and technical files on your headset fo
 Meta independently handles information associated with its store, headset, purchases and platform services under [Meta’s Privacy Policy](https://www.meta.com/privacy/). This policy does not govern Meta’s processing.
 
 
-This privacy-policy webpage is hosted on GitHub Pages. GitHub may process standard website request information, such as IP addresses, under the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). We have not added analytics, advertising or tracking scripts to this page.
+This privacy-policy webpage is hosted on GitHub. GitHub may process standard website request information, such as IP addresses, under the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). We have not added analytics, advertising or tracking scripts to this page.
 
 
 
